@@ -1,0 +1,36 @@
+tipo,cwe,descripcion,owasp_top10_2025,owasp_api_2023,severidad
+sqli,CWE-89,Inyección SQL,A05:2025,,Alta
+cmdi,CWE-78,Inyección de comandos del SO,A05:2025,,Crítica
+codeinj,CWE-95,Evaluación dinámica de código (eval/exec),A05:2025,,Crítica
+nosqli,CWE-943,Inyección NoSQL,A05:2025,,Alta
+xss,CWE-79,Cross-Site Scripting (XSS),A05:2025,,Media
+ldapi,CWE-90,Inyección LDAP,A05:2025,,Alta
+xpathi,CWE-643,Inyección XPath,A05:2025,,Media
+pathtrav,CWE-22,Path traversal,A01:2025,,Alta
+bola,CWE-639,Autorización a nivel de objeto ausente (BOLA/IDOR),A01:2025,API1:2023,Alta
+bfla,CWE-285,Autorización a nivel de función ausente,A01:2025,API5:2023,Alta
+massassign,CWE-915,Asignación masiva de propiedades,A08:2025,API3:2023,Media
+ssrf,CWE-918,Server-Side Request Forgery (SSRF),A01:2025,API7:2023,Alta
+hardcoded,CWE-798,Credenciales o secretos embebidos,A07:2025,API2:2023,Alta
+weakhash,CWE-328,Hash débil (MD5/SHA-1),A04:2025,,Media
+weakcrypto,CWE-327,Algoritmo/modo criptográfico débil,A04:2025,,Alta
+weakrand,CWE-330,Aleatoriedad insuficiente,A04:2025,,Media
+jwtflaw,CWE-347,Verificación JWT defectuosa,A07:2025,API2:2023,Alta
+missingauth,CWE-306,Endpoint sin autenticación,A07:2025,API2:2023,Alta
+noratelimit,CWE-770,Sin límites de recursos / paginación / rate limiting,,API4:2023,Media
+tlsoff,CWE-295,Validación TLS deshabilitada / transporte sin cifrar,A04:2025,,Media
+cors,CWE-942,CORS permisivo,A02:2025,API8:2023,Media
+misconfig,CWE-16,Configuración insegura,A02:2025,API8:2023,Media
+deserial,CWE-502,Deserialización insegura,A08:2025,,Alta
+swallow,CWE-390,Excepciones ignoradas,A10:2025,,Baja
+logsecret,CWE-532,Datos sensibles en logs,A09:2025,,Media
+cookieflags,CWE-614,Cookie sin atributos de seguridad,A02:2025,,Media
+container,CWE-250,Contenedor con privilegios excesivos,A02:2025,,Media
+supplychain_dl,CWE-494,Descarga de código sin verificación de integridad,A03:2025|A08:2025,,Alta
+unpinned,CWE-1104,Componentes sin versión fija / imagen 'latest',A03:2025,,Baja
+vulndeps,CWE-1395,Dependencia con vulnerabilidades conocidas,A03:2025,,Alta
+trustbound,CWE-501,Violación de límite de confianza,A06:2025,,Media
+openapi_noauth,CWE-306,API sin esquema de seguridad definido,A07:2025,API2:2023,Alta
+openapi_http,CWE-319,API publicada por HTTP sin cifrado,A04:2025,API8:2023,Media
+openapi_limits,CWE-770,Operaciones de lista sin límites ni 429,,API4:2023,Media
+openapi_props,CWE-915,Esquema permite propiedades sensibles escribibles,A08:2025,API3:2023,Media

@@ -1,0 +1,14 @@
+columna,tipo,descripcion
+id,str,Identificador único del registro
+project,str,Proyecto de origen (unidad de partición train/val/test)
+source,str,"Procedencia: owasp-benchmark-1.2, synthetic-controlled, synthetic-benign, external:*"
+language,str,"python, javascript, typescript, java, yaml, properties, dockerfile, compose, requirements, packagejson, pomxml, openapi"
+file_kind,str,code | config
+filename,str,Archivo de origen (referencial)
+code,str,Fragmento de código o configuración
+vulnerable,int,"1 = vulnerable, 0 = seguro / benigno"
+vuln_type,str,Tipo de debilidad (taxonomía propia) o 'safe'
+cwe,str,Identificador CWE del tipo (vacío si seguro)
+labels,str,Categorías OWASP 2025 y API 2023 separadas por '|' (multietiqueta)
+template_id,str,Plantilla/categoría de origen (se usa para la prueba de generalización por plantilla)
+split,str,train | val | test
